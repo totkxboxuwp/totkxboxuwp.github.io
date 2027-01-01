@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#B9E9D2">
+  <meta name="description" content="Free open-source port of Tears of the Kingdom 1.4.3 for Xbox Series X Dev Mode. Build your private Xbox app on Windows from your own legal game copy.">
+  <title>TOTK Xbox | Play on Xbox Series X</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='2' width='28' height='28' rx='8' fill='%23181614'/%3E%3Cpolygon points='16,7 24,22 8,22' fill='%23F7CF74'/%3E%3Ccircle cx='16' cy='18' r='2.6' fill='%23181614'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gasoek+One&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announce" id="announce-bar">
+    <span data-i18n="announceText">Pre-Release v1.0.66.25-pre: steady 1080p, smooth shaders, fast suspend and resume on Xbox Series X.</span>
+    <a class="announce-link" href="#changelog" data-i18n="announceLink">See changelog</a>
+    <button class="announce-close" id="announce-close" type="button" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+  </div>
+
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a class="brand" href="#top" aria-label="TOTK Xbox UWP home">
+        <svg class="brand-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="28" height="28" rx="8" fill="#181614"></rect>
+          <polygon points="16,7 24,22 8,22" fill="#F7CF74"></polygon>
+          <circle cx="16" cy="18" r="2.6" fill="#181614"></circle>
+        </svg>
+        <span id="brand-name">TOTK Xbox UWP</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#features" data-i18n="navFeatures">Features</a>
+        <a href="#preview" data-i18n="navPreview">Preview</a>
+        <a href="#download">
+          <span data-i18n="navBuilder">Builder</span>
+          <span class="nav-pill">MIT</span>
+        </a>
+        <a href="#install" data-i18n="navInstall">Install</a>
+        <a href="#changelog" data-i18n="navChangelog">Changelog</a>
+        <a href="#support" data-i18n="navSupport">Support</a>
+      </nav>
+
+      <div class="nav-right">
+        <div class="lang-group" role="group" aria-label="Language">
+          <button class="lang-btn" type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button class="lang-btn" type="button" data-lang="de" aria-pressed="false">DE</button>
+          <button class="lang-btn" type="button" data-lang="pt" aria-pressed="false">PT</button>
+          <button class="lang-btn" type="button" data-lang="es" aria-pressed="false">ES</button>
+          <button class="lang-btn" type="button" data-lang="ru" aria-pressed="false">RU</button>
+          <button class="lang-btn" type="button" data-lang="fr" aria-pressed="false">FR</button>
+        </div>
+        <a class="btn btn-peach btn-sm" href="#download" data-i18n="navCta">Get Builder</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Full-bleed Lavender Hero -->
+    <section class="hero-band">
+      <svg class="hero-bg-lines" viewBox="0 0 1440 720" preserveAspectRatio="none" fill="none" aria-hidden="true">
+        <path d="M-80 180 C 260 60, 520 340, 880 190 C 1180 70, 1340 210, 1540 120" stroke="#FFFFFF" stroke-width="2" opacity="0.6"></path>
+        <path d="M-60 440 C 310 580, 620 260, 980 430 C 1220 540, 1360 390, 1540 460" stroke="#FFFFFF" stroke-width="2" opacity="0.48"></path>
+        <path d="M-100 620 C 340 490, 740 700, 1180 540 C 1340 480, 1420 520, 1540 500" stroke="#FFFFFF" stroke-width="1.5" opacity="0.4"></path>
+      </svg>
+
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <h1 class="display-font hero-h1">
+              <span class="line-muted" data-i18n="heroLine1">NATIVE PORT</span>
+              <span data-i18n="heroLine2">PLAY ON XBOX</span>
+              <span class="line-brush" data-i18n="heroLine3">SERIES X</span>
+            </h1>
+
+            <p class="hero-sub-strong" data-i18n="heroStrong">Native Xbox Series X Dev Mode port.</p>
+            <p class="hero-desc" data-i18n="heroDesc">Play Tears of the Kingdom 1.4.3 on Xbox Series X using your own legal game copy. Free open-source project with no game files or keys hosted.</p>
+
+            <div class="hero-actions">
+              <a class="btn btn-peach" id="hero-builder-btn" href="https://github.com/karlliyon2/totk-xbox-uwp/releases/tag/v1.0.66.25-pre" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3v12"></path>
+                  <path d="m7 10 5 5 5-5"></path>
+                  <path d="M5 21h14"></path>
+                </svg>
+                <span data-i18n="heroCtaPrimary">Download Pre-Release</span>
+              </a>
+              <a class="btn btn-white-violet" id="hero-source-link" href="https://github.com/karlliyon2/totk-xbox-uwp" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+                <span data-i18n="heroCtaSecondary">Source on GitHub</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Layered 3-window product vignette -->
+          <div class="hero-stage">
+            <div class="stage-terminal" aria-hidden="true">
+              <div class="win-bar">
+                <span class="win-dots"><i></i><i></i><i></i></span>
+                <span>TOTK-XBOX-SETUP</span>
+              </div>
+              <div class="term-body">
+                <div class="term-dim">$ totk-xbox-setup</div>
+                <div class="term-info">1. Select your legal game copy (1.0.0 + 1.4.3)</div>
+                <div class="term-ok">2. Prepare graphics shaders on PC</div>
+                <div class="term-ok">3. Build your private Xbox app</div>
+                <div class="term-ok">Ready to install on Xbox Dev Mode</div>
+              </div>
+            </div>
+
+            <div class="stage-screen">
+              <div class="win-bar win-bar-light">
+                <span class="win-dots"><i></i><i></i><i></i></span>
+                <span data-i18n="heroWinLabel">XBOX SERIES X / 1080P + 4K UPSCALE / SMOOTH PLAY</span>
+              </div>
+              <button class="stage-screen-btn" id="hero-shot-btn" type="button" aria-label="Inspect hero Xbox screenshot">
+                <img src="assets/hero.jpg" alt="TOTK Xbox UWP sunbeams forest running on Xbox Series X Dev Mode">
+              </button>
+            </div>
+
+            <div class="stage-proof">
+              <div class="stage-proof-title">
+                <span class="proof-dot" aria-hidden="true"></span>
+                <span data-i18n="heroProofTitle">Tested on real Xbox Series X</span>
+              </div>
+              <div class="stage-proof-stats tabular">
+                <span class="mini-chip mini-chip-mint">1080p + 4K Upscale</span>
+                <span class="mini-chip mini-chip-amber">No Shader Stutter</span>
+                <span class="mini-chip mini-chip-lavender">All 4 Abilities</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-values">
+          <div class="hero-val-item">
+            <span class="hero-val-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </span>
+            <div>
+              <strong data-i18n="val1Title">Free &amp; Open Source</strong>
+              <span data-i18n="val1Sub">No game files, keys, or paid builds are hosted here.</span>
+            </div>
+          </div>
+          <div class="hero-val-item">
+            <span class="hero-val-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+            </span>
+            <div>
+              <strong data-i18n="val2Title">No Shader Stutter</strong>
+              <span data-i18n="val2Sub">Shaders are prepared ahead of time on your PC.</span>
+            </div>
+          </div>
+          <div class="hero-val-item">
+            <span class="hero-val-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="12" rx="2"></rect>
+                <line x1="8" y1="20" x2="16" y2="20"></line>
+                <line x1="12" y1="16" x2="12" y2="20"></line>
+              </svg>
+            </span>
+            <div>
+              <strong data-i18n="val3Title">Build On Your PC</strong>
+              <span data-i18n="val3Sub">Create your private Xbox app from your own game copy.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="wave-wrap" style="background: var(--lavender);" aria-hidden="true">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+        <path d="M0,26 C240,60 480,0 720,30 C960,60 1200,4 1440,30 L1440,60 L0,60 Z" fill="#F5F2EE"></path>
+      </svg>
+    </div>
+
+    <!-- Color-coded Asymmetric Bento Grid -->
+    <section class="band" id="features">
+      <div class="container">
+        <div class="band-header">
+          <h2 class="display-font" data-i18n="featuresHeading">Everything built for Xbox</h2>
+          <p data-i18n="featuresSub">Tuned specifically for Xbox Series X Dev Mode memory limits and smooth TV play.</p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card bento-mint">
+            <div>
+              <h3 data-i18n="bento1Title">Steady 1080p + 4K TV Upscaling</h3>
+              <p data-i18n="bento1Desc">Clean image scaled sharply to 4K TVs with no frame rate drop in the latest build.</p>
+            </div>
+            <div class="sticker tabular">
+              <div class="sticker-row">
+                <span>TV Output</span>
+                <span>4K (3840x2160)</span>
+              </div>
+              <div class="sticker-row">
+                <span>Shader Freezes</span>
+                <span style="color:#2b7a40">None</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="bento-card bento-lavender bento-tall">
+            <div>
+              <h3 data-i18n="bento2Title">No Stutter While Playing</h3>
+              <p data-i18n="bento2Desc">Graphics shaders are prepared on your PC ahead of time, so the game does not freeze during exploration or combat.</p>
+            </div>
+            <div class="sticker">
+              <div class="pipe-flow">
+                <div class="pipe-node"><span>1. Your Copy</span><span>Local PC</span></div>
+                <div class="pipe-node"><span>2. Convert</span><span>On PC</span></div>
+                <div class="pipe-node"><span>3. Preload</span><span>Ready Cache</span></div>
+                <div class="pipe-node"><span>4. Play</span><span>Smooth on Xbox</span></div>
+              </div>
+            </div>
+            <div class="chip-wrap tabular">
+              <span class="mini-chip">No Stutter</span>
+              <span class="mini-chip">No Game Files Hosted</span>
+            </div>
+          </article>
+
+          <article class="bento-card bento-amber">
+            <div>
+              <h3 data-i18n="bento3Title">Smart Memory Guard</h3>
+              <p data-i18n="bento3Desc">Keeps memory usage safely inside Xbox Dev Mode limits across sky islands, surface, and depths.</p>
+            </div>
+            <div class="sticker tabular">
+              <div class="sticker-row">
+                <span>Memory Headroom</span>
+                <span>Safe</span>
+              </div>
+              <div class="uma-track" aria-hidden="true">
+                <div class="uma-used"></div>
+                <div class="uma-free"></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="bento-card bento-peach">
+            <div>
+              <h3 data-i18n="bento4Title">Fast Suspend and Resume</h3>
+              <p data-i18n="bento4Desc">Switch away and return to your session in under 0.2 seconds without losing progress.</p>
+            </div>
+            <div class="sticker tabular">
+              <div class="sticker-row">
+                <span>Resume Time</span>
+                <span>Under 0.2s</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="bento-card bento-sky">
+            <div>
+              <h3 data-i18n="bento5Title">All 4 Abilities &amp; Controller Menu</h3>
+              <p data-i18n="bento5Desc">Ultrahand, Fuse, Recall, and Ascend all work on Xbox, plus a simple controller menu opened with View + Menu.</p>
+            </div>
+            <div class="chip-wrap">
+              <span class="mini-chip mini-chip-sky">Ultrahand</span>
+              <span class="mini-chip mini-chip-sky">Fuse</span>
+              <span class="mini-chip mini-chip-sky">Recall</span>
+              <span class="mini-chip mini-chip-sky">Ascend</span>
+              <span class="mini-chip">View + Menu</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="wave-wrap" style="background: var(--bg);" aria-hidden="true">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+        <path d="M0,32 C280,0 560,60 880,26 C1140,0 1320,44 1440,22 L1440,60 L0,60 Z" fill="#222325"></path>
+      </svg>
+    </div>
+
+    <!-- Deep Charcoal Hardware Preview Band -->
+    <section class="band dark-band" id="preview">
+      <div class="container">
+        <div class="band-header">
+          <h2 class="display-font" data-i18n="previewHeading">Captured on real hardware</h2>
+          <p data-i18n="previewSub">Unedited screenshots taken straight from Xbox Series X Dev Mode.</p>
+        </div>
+
+        <div class="dark-gallery" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <div class="wave-wrap" style="background: var(--dark-bg);" aria-hidden="true">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+        <path d="M0,20 C320,58 640,0 960,34 C1200,58 1340,14 1440,28 L1440,60 L0,60 Z" fill="#F5F2EE"></path>
+      </svg>
+    </div>
+
+    <!-- Setup Guide Accordion -->
+    <section class="band" id="install">
+      <div class="container">
+        <div class="band-header">
+          <h2 class="display-font" data-i18n="installHeading">Setup guide</h2>
+          <p data-i18n="installSub">Follow these seven steps once to build and install your local package.</p>
+        </div>
+
+        <button class="accordion-trigger" id="install-toggle" type="button" aria-expanded="false" aria-controls="install-panel">
+          <span id="install-toggle-label" data-i18n="installToggleShow">Show install guide</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </button>
+
+        <div class="accordion-panel" id="install-panel" hidden>
+          <ol class="step-list" id="step-list"></ol>
+          <div class="cmd-row">
+            <code id="usb-acl-cmd">icacls "&lt;USB_DRIVE&gt;:\totk_data" /grant "*S-1-15-2-1:(OI)(CI)(RX)" /T</code>
+            <button class="btn btn-white btn-sm" id="copy-usb-cmd" type="button" data-i18n="copyBtn">Copy</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="wave-wrap" style="background: var(--bg);" aria-hidden="true">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+        <path d="M0,34 C300,2 620,58 940,22 C1180,0 1320,38 1440,24 L1440,60 L0,60 Z" fill="#BFE2FF"></path>
+      </svg>
+    </div>
+
+    <!-- Download Band -->
+    <section class="band mint-band" id="download">
+      <div class="container">
+        <div class="band-header">
+          <h2 class="display-font" data-i18n="downloadHeading">Build &amp; Download</h2>
+          <p data-i18n="downloadLead">Build your own Xbox app locally on Windows from your legal game copy. Zero copyrighted files are hosted here.</p>
+        </div>
+
+        <div class="white-card">
+          <div class="card-actions">
+            <a class="btn btn-peach" id="btn-download-builder" href="https://github.com/karlliyon2/totk-xbox-uwp/releases/tag/v1.0.66.25-pre" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3v12"></path>
+                <path d="m7 10 5 5 5-5"></path>
+                <path d="M5 21h14"></path>
+              </svg>
+              <span data-i18n="btnDownloadBuilder">Download Pre-Release (v1.0.66.25)</span>
+            </a>
+
+            <a class="btn btn-white" id="btn-browse-source" href="https://github.com/karlliyon2/totk-xbox-uwp" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="btnBrowseSource">View Source on GitHub</span>
+            </a>
+          </div>
+
+          <p class="note-inline" id="coming-soon-note" data-i18n="btnComingSoonNote" hidden>Builder zip will be linked here on public release.</p>
+
+          <ul class="req-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span data-i18n="reqDump">Your own legal base 1.0.0 and update 1.4.3 dump with prod.keys</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span data-i18n="reqPc">Windows 10/11 x64 PC with at least 40 GiB free space to run the builder</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span data-i18n="reqXbox">Xbox Series X in Dev Mode with Game Mode enabled (5,120 MiB)</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="wave-wrap" style="background: var(--mint);" aria-hidden="true">
+      <svg viewBox="0 0 1440 50" preserveAspectRatio="none">
+        <path d="M0,22 C340,52 720,0 1080,32 C1260,46 1380,18 1440,24 L1440,50 L0,50 Z" fill="#B9E9D2"></path>
+      </svg>
+    </div>
+
+    <!-- Lavender Support Band -->
+    <section class="band lavender-band" id="support">
+      <div class="container">
+        <div class="band-header">
+          <h2 class="display-font" data-i18n="supportHeading">Support open-source dev</h2>
+          <p data-i18n="supportSub">Source code and builder stay free under the MIT License. Voluntary support funds test hardware (such as an Xbox Series S) and D3D12 optimizations. No paywalls and no early-access binaries.</p>
+        </div>
+
+        <div class="support-grid">
+          <a class="support-card support-card-primary" id="link-sponsors" href="https://github.com/sponsors/karlliyon2" target="_blank" rel="noopener noreferrer">
+            <div>
+              <strong data-i18n="btnSponsors">GitHub Sponsors</strong>
+              <span data-i18n="btnSponsorsMeta">Direct payout via GitHub</span>
+            </div>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17 17 7"></path>
+              <path d="M7 7h10v10"></path>
+            </svg>
+          </a>
+
+          <a class="support-card" id="link-patreon" href="#">
+            <div>
+              <strong data-i18n="btnPatreon">Patreon</strong>
+              <span data-i18n="btnPatreonMeta">Card or bank support</span>
+            </div>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17 17 7"></path>
+              <path d="M7 7h10v10"></path>
+            </svg>
+          </a>
+        </div>
+
+        <div class="crypto-list" id="crypto-container" hidden>
+          <h3 data-i18n="cryptoHeading">Optional crypto addresses</h3>
+          <div id="crypto-rows"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="wave-wrap" style="background: var(--lavender);" aria-hidden="true">
+      <svg viewBox="0 0 1440 50" preserveAspectRatio="none">
+        <path d="M0,26 C320,0 640,48 980,18 C1220,0 1340,32 1440,22 L1440,50 L0,50 Z" fill="#F5F2EE"></path>
+      </svg>
+    </div>
+
+    <!-- Changelog -->
+    <section class="band" id="changelog">
+      <div class="container">
+        <div class="band-header">
+          <h2 class="display-font" data-i18n="changelogHeading">Changelog</h2>
+          <p data-i18n="changelogSub">Milestones measured on real Xbox Series X Dev Mode hardware.</p>
+        </div>
+
+        <div class="filter-row" id="changelog-filters" role="group" aria-label="Changelog filter"></div>
+        <div class="changelog-list" id="changelog-list"></div>
+      </div>
+    </section>
+
+    <!-- Credits -->
+    <section class="band" id="community" style="padding-top: 0;">
+      <div class="container">
+        <div class="band-header">
+          <h2 class="display-font" data-i18n="creditsHeading">Credits and community</h2>
+          <p data-i18n="creditsSub">Built independently on top of open-source clean-room foundations.</p>
+        </div>
+
+        <div class="credits-card">
+          <div class="credit-row">
+            <span class="credit-label" data-i18n="creditAuthorsLabel">Xbox Series X Port</span>
+            <span class="credit-val" id="credit-authors">
+              <a href="https://github.com/Karlliyon2" target="_blank" rel="noopener noreferrer">karlliyon2</a> &amp; <a href="https://github.com/tainguyenn23" target="_blank" rel="noopener noreferrer">tainguyenn23</a>
+            </span>
+          </div>
+          <div class="credit-row">
+            <span class="credit-label" data-i18n="creditUpstreamLabel">Original PC Port Base</span>
+            <span class="credit-val">
+              <a id="link-upstream" href="https://github.com/valentderah/totk-pc-recomp" target="_blank" rel="noopener noreferrer">valentderah/totk-pc-recomp (MIT)</a>
+            </span>
+          </div>
+          <div class="credit-row">
+            <span class="credit-label" data-i18n="creditDepsLabel">Open-Source Tools</span>
+            <span class="credit-val">Mesa, AMD FidelityFX, Dear ImGui, hactool, Zstandard, libopus, libvpx</span>
+          </div>
+          <div class="credit-row">
+            <span class="credit-label" data-i18n="creditCommunityLabel">Links</span>
+            <span class="credit-val">
+              <a id="link-youtube" href="#" data-i18n="linkYoutube">YouTube Channel</a>
+              <a id="link-discord-1" href="#" data-i18n="linkDiscordPrimary">Xbox Dev Mode Discord</a>
+              <a id="link-discord-2" href="#" data-i18n="linkDiscordSecondary">Homebrew Community Discord</a>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="wave-wrap" style="background: var(--bg);" aria-hidden="true">
+    <svg viewBox="0 0 1440 50" preserveAspectRatio="none">
+      <path d="M0,26 C300,52 620,0 960,30 C1180,48 1340,14 1440,22 L1440,50 L0,50 Z" fill="#222325"></path>
+    </svg>
+  </div>
+
+  <footer class="dark-band footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-links">
+          <a href="#features" data-i18n="navFeatures">Features</a>
+          <a href="#preview" data-i18n="navPreview">Preview</a>
+          <a href="#download" data-i18n="navBuilder">Builder</a>
+          <a href="#install" data-i18n="navInstall">Install</a>
+          <a href="#changelog" data-i18n="navChangelog">Changelog</a>
+          <a href="#support" data-i18n="navSupport">Support</a>
+        </div>
+        <a class="footer-links" href="#top" data-i18n="backToTop">Back to top</a>
+      </div>
+      <p class="footer-disclaimer" data-i18n="footerDisclaimer">
+        Independent open-source project under the MIT License. Not affiliated with or endorsed by Nintendo or Microsoft. No game files, keys, or prebuilt game binaries are distributed.
+      </p>
+    </div>
+  </footer>
+
+  <dialog id="changelog-dialog" aria-labelledby="cl-dialog-title">
+    <div class="dialog-head">
+      <div>
+        <div class="cl-ver tabular" id="cl-dialog-ver"></div>
+        <h3 id="cl-dialog-title"></h3>
+      </div>
+      <button class="dialog-close" id="cl-dialog-close" type="button" aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <div class="dialog-body">
+      <ul id="cl-dialog-list"></ul>
+    </div>
+  </dialog>
+
+  <dialog id="lightbox-dialog" class="lightbox" aria-labelledby="lb-dialog-title">
+    <div class="dialog-head">
+      <h3 id="lb-dialog-title"></h3>
+      <button class="dialog-close" id="lb-dialog-close" type="button" aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <img id="lb-dialog-img" src="" alt="">
+  </dialog>
+
+  <script src="site-config.js" defer></script>
+  <script src="i18n.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
