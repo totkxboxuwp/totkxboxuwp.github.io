@@ -18,7 +18,7 @@ window.SITE_CONFIG = {
     upstream: "https://github.com/valentderah/totk-pc-recomp",
     youtube: "#",
     githubSponsors: "https://github.com/sponsors/karlliyon2",
-    patreon: "#",
+    patreon: "https://www.patreon.com/c/Karlliyon",
     discordPrimary: "#",
     discordSecondary: "#"
   },
