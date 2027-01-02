@@ -4,7 +4,7 @@
 window.I18N = {
   en: {
     pageTitle: "TOTK Xbox | Play on Xbox Series X",
-    announceText: "Pre-Release v1.0.66.25-pre: steady 1080p, smooth shaders, fast suspend and resume on Xbox Series X.",
+    announceText: "Release v1.0.66.36: 12,926 preloaded shaders, LAN Web Portal, phone motion aiming, and 6-language 1-Click installer.",
     announceLink: "See updates",
     navFeatures: "Features",
     navPreview: "Screenshots",
@@ -18,7 +18,7 @@ window.I18N = {
     heroLine3: "SERIES X",
     heroStrong: "Native Xbox Series X Dev Mode port.",
     heroDesc: "Play Tears of the Kingdom 1.4.3 on Xbox Series X using your own legal game copy. Free open-source project with no game files or keys hosted.",
-    heroCtaPrimary: "Download Pre-Release",
+    heroCtaPrimary: "Download v1.0.66.36",
     heroCtaSecondary: "Source on GitHub",
     heroWinLabel: "XBOX SERIES X / 1080P + 4K UPSCALE / SMOOTH PLAY",
     heroProofTitle: "Tested on real Xbox Series X",
@@ -59,17 +59,17 @@ window.I18N = {
     copyBtn: "Copy",
     copiedBtn: "Copied",
     steps: [
-      { title: "Download the pre-release files", body: "Download the source and seed pack from GitHub Releases and extract them to a short folder path without spaces." },
-      { title: "Select your own legal game copy", body: "Use your own legally dumped base game 1.0.0, update 1.4.3, and prod.keys on Windows." },
-      { title: "Build your private app on PC", body: "The build script extracts data, prepares shaders ahead of time, and creates your personal Xbox app package on your PC." },
-      { title: "Install through Xbox Device Portal", body: "Open Device Portal and install totk.cer, Microsoft.VCLibs.x64.14.00.appx, and your locally generated totk.appx in that order." },
-      { title: "Switch app type to Game Mode", body: "In Xbox Dev Home, open the app details and switch its type to Game Mode so it gets the full Dev Mode memory limit." },
-      { title: "Copy data to a USB 3.0 drive", body: "Place the generated totk_data folder at the root of an NTFS USB drive and run the permission command below once on Windows." },
-      { title: "Launch and controls", body: "Start the app on Xbox. Press View + Menu to open the settings menu, and press L3 + R3 to toggle the FPS counter." }
+      { title: "Download source and tools pack", body: "Download the v1.0.66.36 source code and totk-xbox-v1.0.66.36-tools.zip from GitHub Releases, then extract both to short folder paths without spaces." },
+      { title: "Prepare your own legal game copy", body: "Use your own legally dumped base game 1.0.0, update 1.4.3, and prod.keys on Windows. tools/hactool.exe is included in the ZIP to extract locally." },
+      { title: "Build your private Xbox app", body: "Double-click 2-Build-Xbox-Package.cmd to build totk.appx on PC with all 12,926 shader seeds pre-wired. The script auto-detects Visual Studio and Windows SDK." },
+      { title: "Install with 1-Click Installer", body: "Double-click 1-Start-Xbox-Installer.cmd to open the 6-language GUI installer and install totk.cer, VCLibs, and totk.appx over Xbox Device Portal without touching saves." },
+      { title: "Switch app type to Game Mode", body: "The 1-Click installer can switch Game Mode automatically, or open Xbox Dev Home, view app details, and select Game Mode for full 5,120 MiB memory." },
+      { title: "Add game data (USB or LocalState)", body: "Copy totk_data to the root of an NTFS USB 3.0 drive and run the permission command below once on Windows, or upload game data with 1-Start-Xbox-Installer.cmd." },
+      { title: "Launch, controls, and Web Portal", body: "Start the app on Xbox. Press View + Menu for settings, L3 + R3 for FPS, and open the built-in 6-language LAN Web Portal from phone or PC for saves, mods, cheats, screenshots, and motion aiming." }
     ],
     downloadHeading: "Build & Download",
     downloadLead: "Build your own Xbox app locally on Windows from your legal game copy. Zero copyrighted files are hosted here.",
-    btnDownloadBuilder: "Download Pre-Release (v1.0.66.25)",
+    btnDownloadBuilder: "Download Tools & Seeds (v1.0.66.36)",
     btnComingSoonNote: "Download links will appear here once published.",
     btnBrowseSource: "View Source on GitHub",
     reqDump: "Your own legal base 1.0.0, update 1.4.3, and prod.keys",
@@ -85,7 +85,7 @@ window.I18N = {
     changelogHeading: "Updates",
     changelogSub: "Progress tested on real Xbox Series X Dev Mode hardware.",
     filterAll: "All",
-    filterPreRelease: "Pre-Release",
+    filterPreRelease: "Releases",
     filterPerformance: "Performance",
     filterGraphics: "Graphics",
     filterStability: "Stability",
@@ -102,6 +102,20 @@ window.I18N = {
     footerDisclaimer: "Independent free open-source project. Not affiliated with or endorsed by Nintendo or Microsoft. No game files, keys, or prebuilt Xbox apps are distributed.",
     backToTop: "Back to top",
     changelog: [
+      {
+        id: "v106636",
+        version: "v1.0.66.36",
+        date: "2027-01-02",
+        category: "Pre-Release",
+        title: "Final release with 12,926 shaders, Web Portal, motion aiming, and 1-Click installer",
+        summary: "Portable Windows build scripts, bundled clean helper tools, 6-language UI sync, and full-map shader seeds.",
+        details: [
+          "12,926 hash-only shader preload entries covering Sky, Surface, Depths, and all 5 Temples (0 hard errors across 115,100 test frames).",
+          "Fixed fast-travel loading screen glitches and Shrine interior color shifts.",
+          "Added built-in LAN Web Portal (save backup/restore, mods, cheats, screenshots) and phone motion/gyro aiming (DSU).",
+          "Included portable Windows build scripts, clean helper tools (hactool, spirv_to_dxil, totk_xlate), and 1-Click Xbox installer synced to EN/DE/PT/ES/RU/FR."
+        ]
+      },
       {
         id: "v106625",
         version: "v1.0.66.25-pre",
@@ -161,7 +175,7 @@ window.I18N = {
 
   de: {
     pageTitle: "TOTK Xbox | Auf Xbox Series X spielen",
-    announceText: "Pre-Release v1.0.66.25-pre: stabiles 1080p, fluessige Shader und schnelles Suspend/Resume auf Xbox Series X.",
+    announceText: "Release v1.0.66.36: 12.926 vorab geladene Shader, LAN-Webportal, Handy-Bewegungssteuerung und 1-Klick-Installer.",
     announceLink: "Updates ansehen",
     navFeatures: "Funktionen",
     navPreview: "Bilder",
@@ -175,7 +189,7 @@ window.I18N = {
     heroLine3: "SERIES X",
     heroStrong: "Nativer Port fuer Xbox Series X Dev Mode.",
     heroDesc: "Spiele Tears of the Kingdom 1.4.3 auf Xbox Series X mit deiner eigenen legalen Spielkopie. Freies Open-Source-Projekt ohne Spieldateien oder Schluessel.",
-    heroCtaPrimary: "Pre-Release laden",
+    heroCtaPrimary: "v1.0.66.36 laden",
     heroCtaSecondary: "Code auf GitHub",
     heroWinLabel: "XBOX SERIES X / 1080P + 4K UPSCALE / FLUESSIG",
     heroProofTitle: "Auf echter Xbox Series X getestet",
@@ -216,17 +230,17 @@ window.I18N = {
     copyBtn: "Kopieren",
     copiedBtn: "Kopiert",
     steps: [
-      { title: "Pre-Release herunterladen", body: "Quellcode und Seed-Paket aus GitHub Releases in einen kurzen Ordnerpfad ohne Leerzeichen entpacken." },
-      { title: "Eigene legale Spielkopie waehlen", body: "Eigene legale Sicherung von Basisspiel 1.0.0, Update 1.4.3 und prod.keys unter Windows nutzen." },
-      { title: "Eigene App am PC erstellen", body: "Das Build-Skript entpackt die Daten, bereitet Shader vorab auf und baut dein privates Xbox-Paket." },
-      { title: "Ueber Xbox Device Portal installieren", body: "totk.cer, Microsoft.VCLibs.x64.14.00.appx und dein lokal erzeugtes totk.appx in dieser Reihenfolge installieren." },
-      { title: "Auf Game Mode umstellen", body: "In Xbox Dev Home die App-Details oeffnen und den App-Typ auf Game Mode setzen." },
-      { title: "Daten auf USB 3.0 kopieren", body: "Den Ordner totk_data ins Hauptverzeichnis eines NTFS-USB-Laufwerks kopieren und den Befehl unten einmalig ausfuehren." },
-      { title: "Start und Steuerung", body: "App starten. View + Menu oeffnet die Einstellungen, L3 + R3 schaltet die FPS-Anzeige um." }
+      { title: "Quellcode und Tools-Paket laden", body: "Lade den Quellcode v1.0.66.36 und totk-xbox-v1.0.66.36-tools.zip aus GitHub Releases herunter und entpacke beide in kurze Ordner ohne Leerzeichen." },
+      { title: "Eigene legale Spielkopie vorbereiten", body: "Nutze deine legale Sicherung von Basisspiel 1.0.0, Update 1.4.3 und prod.keys unter Windows. tools/hactool.exe liegt fuer lokales Entpacken bei." },
+      { title: "Private Xbox-App erstellen", body: "Starte 2-Build-Xbox-Package.cmd per Doppelklick, um totk.appx samt 12.926 Shader-Seeds lokal zu bauen. Visual Studio und Windows SDK werden automatisch erkannt." },
+      { title: "Mit 1-Klick-Installer installieren", body: "Starte 1-Start-Xbox-Installer.cmd per Doppelklick fuer die 6-Sprachen-GUI und installiere totk.cer, VCLibs und totk.appx ueber das Device Portal ohne Save-Verlust." },
+      { title: "Auf Game Mode umstellen", body: "Der 1-Klick-Installer schaltet Game Mode auf Wunsch automatisch ein, sonst in Xbox Dev Home unter App-Details fuer volle 5.120 MiB waehlen." },
+      { title: "Spieldaten kopieren (USB oder LocalState)", body: "Kopiere totk_data ins Hauptverzeichnis eines NTFS-USB-3.0-Laufwerks und fuehre den Befehl unten einmalig aus, oder lade die Daten per Installer hoch." },
+      { title: "Start, Steuerung und Webportal", body: "Starte die App auf Xbox. View + Menu oeffnet Einstellungen, L3 + R3 die FPS. Das integrierte 6-Sprachen-Webportal bietet Backups, Mods, Cheats, Screenshots und Gyro." }
     ],
     downloadHeading: "Bauen & Download",
     downloadLead: "Erstelle deine eigene Xbox-App lokal unter Windows aus deiner legalen Spielkopie. Hier liegen keine geschuetzten Dateien.",
-    btnDownloadBuilder: "Pre-Release laden (v1.0.66.25)",
+    btnDownloadBuilder: "Tools & Seeds laden (v1.0.66.36)",
     btnComingSoonNote: "Download-Links erscheinen hier nach der Veroeffentlichung.",
     btnBrowseSource: "Code auf GitHub ansehen",
     reqDump: "Eigene legale Kopie von 1.0.0, Update 1.4.3 und prod.keys",
@@ -242,7 +256,7 @@ window.I18N = {
     changelogHeading: "Updates",
     changelogSub: "Fortschritte getestet auf echter Xbox Series X Dev Mode Hardware.",
     filterAll: "Alle",
-    filterPreRelease: "Pre-Release",
+    filterPreRelease: "Releases",
     filterPerformance: "Leistung",
     filterGraphics: "Grafik",
     filterStability: "Stabilitaet",
@@ -259,6 +273,20 @@ window.I18N = {
     footerDisclaimer: "Unabhaengiges freies Open-Source-Projekt. Nicht verbunden mit Nintendo oder Microsoft. Keine Spieldateien, Schluessel oder fertigen Xbox-Apps werden verteilt.",
     backToTop: "Nach oben",
     changelog: [
+      {
+        id: "v106636",
+        version: "v1.0.66.36",
+        date: "2027-01-02",
+        category: "Pre-Release",
+        title: "Finale Version mit 12.926 Shadern, Webportal, Gyro und 1-Klick-Installer",
+        summary: "Portable Windows-Build-Skripte, saubere Hilfstools, 6-Sprachen-UI und Shader-Seeds fuer alle 5 Tempel.",
+        details: [
+          "12.926 Hash-Shader-Eintraege fuer Himmel, Oberwelt, Untergrund und alle 5 Tempel (0 harte Fehler in 115.100 Frames).",
+          "Fehler im Ladebildschirm beim Schnellreisen und Farbverschiebungen in Schreinen behoben.",
+          "Integriertes LAN-Webportal (Save-Backup, Mods, Cheats, Screenshots) sowie Handy-Bewegungssteuerung (DSU) hinzugefuegt.",
+          "Portable Build-Skripte, Hilfstools (hactool, spirv_to_dxil, totk_xlate) und 1-Klick-Installer in EN/DE/PT/ES/RU/FR enthalten."
+        ]
+      },
       {
         id: "v106625",
         version: "v1.0.66.25-pre",
@@ -318,7 +346,7 @@ window.I18N = {
 
   pt: {
     pageTitle: "TOTK Xbox | Jogue no Xbox Series X",
-    announceText: "Pre-Release v1.0.66.25-pre: 1080p estavel, shaders sem travar e retorno rapido no Xbox Series X.",
+    announceText: "Versao v1.0.66.36: 12.926 shaders pre-carregados, Portal Web LAN, mira por movimento e instalador em 6 idiomas.",
     announceLink: "Ver novidades",
     navFeatures: "Recursos",
     navPreview: "Capturas",
@@ -332,7 +360,7 @@ window.I18N = {
     heroLine3: "SERIES X",
     heroStrong: "Port nativo para Xbox Series X Dev Mode.",
     heroDesc: "Jogue Tears of the Kingdom 1.4.3 no Xbox Series X usando sua propria copia legal do jogo. Projeto gratuito e aberto, sem arquivos do jogo ou chaves.",
-    heroCtaPrimary: "Baixar Pre-Release",
+    heroCtaPrimary: "Baixar v1.0.66.36",
     heroCtaSecondary: "Codigo no GitHub",
     heroWinLabel: "XBOX SERIES X / 1080P + 4K UPSCALE / FLUIDO",
     heroProofTitle: "Testado no Xbox Series X real",
@@ -373,17 +401,17 @@ window.I18N = {
     copyBtn: "Copiar",
     copiedBtn: "Copiado",
     steps: [
-      { title: "Baixe os arquivos do pre-release", body: "Baixe o codigo e o pacote de preload no GitHub Releases e extraia em uma pasta curta sem espacos." },
-      { title: "Escolha sua copia legal", body: "Use sua propria copia legal do jogo base 1.0.0, update 1.4.3 e prod.keys no Windows." },
-      { title: "Monte seu app no PC", body: "O script extrai os dados, prepara os shaders antes e cria seu pacote privado do Xbox." },
-      { title: "Instale pelo Xbox Device Portal", body: "Instale totk.cer, Microsoft.VCLibs.x64.14.00.appx e o seu totk.appx nessa ordem." },
-      { title: "Mude o app para Game Mode", body: "No Xbox Dev Home, abra os detalhes do app e mude o tipo para Game Mode." },
-      { title: "Copie os dados para USB 3.0", body: "Coloque a pasta totk_data na raiz de um USB NTFS e rode o comando abaixo uma vez no Windows." },
-      { title: "Abrir e controles", body: "Inicie o app no Xbox. Use View + Menu para opcoes e L3 + R3 para mostrar o FPS." }
+      { title: "Baixe o codigo e o pacote tools", body: "Baixe o codigo v1.0.66.36 e totk-xbox-v1.0.66.36-tools.zip no GitHub Releases e extraia ambos em pastas curtas sem espacos." },
+      { title: "Prepare sua copia legal", body: "Use sua propria copia legal do jogo base 1.0.0, update 1.4.3 e prod.keys no Windows. tools/hactool.exe ja esta incluso para extracao local." },
+      { title: "Monte seu app privado do Xbox", body: "Clique duas vezes em 2-Build-Xbox-Package.cmd para gerar totk.appx com os 12.926 seeds de shaders. Visual Studio e Windows SDK sao detectados automaticamente." },
+      { title: "Instale com o instalador 1-Clique", body: "Clique duas vezes em 1-Start-Xbox-Installer.cmd para abrir a GUI em 6 idiomas e instalar totk.cer, VCLibs e totk.appx pelo Device Portal sem mexer nos saves." },
+      { title: "Mude para Game Mode", body: "O instalador pode ativar o Game Mode automaticamente, ou mude em Xbox Dev Home nos detalhes do app para liberar 5.120 MiB." },
+      { title: "Adicione os dados (USB ou LocalState)", body: "Copie totk_data para a raiz de um USB 3.0 NTFS e rode o comando abaixo uma vez no Windows, ou envie os dados pelo proprio instalador." },
+      { title: "Abrir, controles e Portal Web", body: "Inicie no Xbox. View + Menu abre ajustes, L3 + R3 mostra FPS, e o Portal Web LAN em 6 idiomas gerencia saves, mods, cheats, capturas e mira por movimento." }
     ],
     downloadHeading: "Montar e Baixar",
     downloadLead: "Gere seu proprio app do Xbox no Windows usando sua copia legal. Nenhum arquivo protegido fica hospedado aqui.",
-    btnDownloadBuilder: "Baixar Pre-Release (v1.0.66.25)",
+    btnDownloadBuilder: "Baixar Tools e Seeds (v1.0.66.36)",
     btnComingSoonNote: "Os links serao exibidos aqui apos a publicacao.",
     btnBrowseSource: "Ver codigo no GitHub",
     reqDump: "Sua copia legal 1.0.0, update 1.4.3 e prod.keys",
@@ -399,7 +427,7 @@ window.I18N = {
     changelogHeading: "Novidades",
     changelogSub: "Progresso testado em Xbox Series X Dev Mode real.",
     filterAll: "Todos",
-    filterPreRelease: "Pre-Release",
+    filterPreRelease: "Versoes",
     filterPerformance: "Desempenho",
     filterGraphics: "Graficos",
     filterStability: "Estabilidade",
@@ -416,6 +444,20 @@ window.I18N = {
     footerDisclaimer: "Projeto independente e gratuito de codigo aberto. Sem ligacao com Nintendo ou Microsoft. Nenhum arquivo do jogo, chave ou app pronto e distribuido.",
     backToTop: "Voltar ao topo",
     changelog: [
+      {
+        id: "v106636",
+        version: "v1.0.66.36",
+        date: "2027-01-02",
+        category: "Pre-Release",
+        title: "Versao final com 12.926 shaders, Portal Web, giroscopio e instalador 1-Clique",
+        summary: "Scripts portateis para Windows, ferramentas auxiliares limpas, UI em 6 idiomas e seeds dos 5 templos.",
+        details: [
+          "12.926 entradas hash de shaders cobrindo ceu, superficie, profundezas e os 5 templos (0 erros graves em 115.100 quadros).",
+          "Corrigidos bugs visuais no carregamento de viagem rapida e mudanca de cor em santuarios.",
+          "Adicionado Portal Web LAN (backup de save, mods, cheats, capturas) e mira por movimento no celular (DSU).",
+          "Inclui scripts portateis, ferramentas (hactool, spirv_to_dxil, totk_xlate) e instalador 1-Clique em EN/DE/PT/ES/RU/FR."
+        ]
+      },
       {
         id: "v106625",
         version: "v1.0.66.25-pre",
@@ -475,7 +517,7 @@ window.I18N = {
 
   es: {
     pageTitle: "TOTK Xbox | Juega en Xbox Series X",
-    announceText: "Pre-Release v1.0.66.25-pre: 1080p estable, shaders sin tirones y retorno rapido en Xbox Series X.",
+    announceText: "Version v1.0.66.36: 12.926 shaders precargados, Portal Web LAN, apuntado por movimiento e instalador en 6 idiomas.",
     announceLink: "Ver novedades",
     navFeatures: "Funciones",
     navPreview: "Capturas",
@@ -489,7 +531,7 @@ window.I18N = {
     heroLine3: "SERIES X",
     heroStrong: "Port nativo para Xbox Series X Dev Mode.",
     heroDesc: "Juega Tears of the Kingdom 1.4.3 en Xbox Series X usando tu propia copia legal del juego. Proyecto gratuito y abierto sin archivos del juego ni claves.",
-    heroCtaPrimary: "Descargar Pre-Release",
+    heroCtaPrimary: "Descargar v1.0.66.36",
     heroCtaSecondary: "Codigo en GitHub",
     heroWinLabel: "XBOX SERIES X / 1080P + 4K UPSCALE / FLUIDO",
     heroProofTitle: "Probado en Xbox Series X real",
@@ -530,17 +572,17 @@ window.I18N = {
     copyBtn: "Copiar",
     copiedBtn: "Copiado",
     steps: [
-      { title: "Descarga el pre-release", body: "Descarga el codigo y el paquete de precarga desde GitHub Releases en una carpeta corta sin espacios." },
-      { title: "Elige tu copia legal", body: "Usa tu propia copia legal 1.0.0, actualizacion 1.4.3 y prod.keys en Windows." },
-      { title: "Crea tu app en el PC", body: "El script extrae datos, prepara shaders antes y genera tu app privada de Xbox." },
-      { title: "Instala por Xbox Device Portal", body: "Instala totk.cer, Microsoft.VCLibs.x64.14.00.appx y tu totk.appx en ese orden." },
-      { title: "Cambia la app a Game Mode", body: "En Xbox Dev Home abre los detalles de la app y cambia el tipo a Game Mode." },
-      { title: "Copia los datos al USB 3.0", body: "Pon la carpeta totk_data en la raiz de un USB NTFS y ejecuta el comando de abajo una vez." },
-      { title: "Iniciar y controles", body: "Abre la app. Usa View + Menu para ajustes y L3 + R3 para ver los FPS." }
+      { title: "Descarga el codigo y el paquete tools", body: "Descarga el codigo v1.0.66.36 y totk-xbox-v1.0.66.36-tools.zip desde GitHub Releases y extrae ambos en carpetas cortas sin espacios." },
+      { title: "Prepara tu copia legal", body: "Usa tu propia copia legal 1.0.0, actualizacion 1.4.3 y prod.keys en Windows. tools/hactool.exe viene incluido para extraer localmente." },
+      { title: "Compila tu app privada de Xbox", body: "Haz doble clic en 2-Build-Xbox-Package.cmd para generar totk.appx con los 12.926 seeds de shaders. Detecta Visual Studio y Windows SDK automaticamente." },
+      { title: "Instala con el instalador 1-Clic", body: "Haz doble clic en 1-Start-Xbox-Installer.cmd para abrir la interfaz en 6 idiomas e instalar totk.cer, VCLibs y totk.appx por Device Portal sin tocar tus partidas." },
+      { title: "Cambia a Game Mode", body: "El instalador puede activar Game Mode solo, o cambialo en Xbox Dev Home dentro de los detalles de la app para usar los 5.120 MiB completos." },
+      { title: "Agrega los datos (USB o LocalState)", body: "Copia totk_data a la raiz de un USB 3.0 NTFS y ejecuta el comando de abajo una vez en Windows, o sube los datos con el instalador." },
+      { title: "Iniciar, controles y Portal Web", body: "Abre la app en Xbox. View + Menu abre ajustes, L3 + R3 muestra FPS y el Portal Web LAN en 6 idiomas gestiona partidas, mods, trucos, capturas y giroscopio." }
     ],
     downloadHeading: "Compilar y Descargar",
     downloadLead: "Crea tu propia app de Xbox en Windows usando tu copia legal. Aqui no se aloja contenido con copyright.",
-    btnDownloadBuilder: "Descargar Pre-Release (v1.0.66.25)",
+    btnDownloadBuilder: "Descargar Tools y Seeds (v1.0.66.36)",
     btnComingSoonNote: "Los enlaces apareceran aqui cuando se publiquen.",
     btnBrowseSource: "Ver codigo en GitHub",
     reqDump: "Tu copia legal 1.0.0, actualizacion 1.4.3 y prod.keys",
@@ -556,7 +598,7 @@ window.I18N = {
     changelogHeading: "Novedades",
     changelogSub: "Avances medidos en Xbox Series X Dev Mode real.",
     filterAll: "Todos",
-    filterPreRelease: "Pre-Release",
+    filterPreRelease: "Versiones",
     filterPerformance: "Rendimiento",
     filterGraphics: "Graficos",
     filterStability: "Estabilidad",
@@ -573,6 +615,20 @@ window.I18N = {
     footerDisclaimer: "Proyecto independiente gratuito de codigo abierto. No afiliado a Nintendo ni Microsoft. No se distribuyen archivos del juego, claves ni apps compiladas.",
     backToTop: "Volver arriba",
     changelog: [
+      {
+        id: "v106636",
+        version: "v1.0.66.36",
+        date: "2027-01-02",
+        category: "Pre-Release",
+        title: "Version final con 12.926 shaders, Portal Web, giroscopio e instalador 1-Clic",
+        summary: "Scripts portatiles para Windows, herramientas limpias, UI en 6 idiomas y seeds de los 5 templos.",
+        details: [
+          "12.926 entradas hash de shaders para cielo, superficie, subsuelo y los 5 templos (0 errores graves en 115.100 fotogramas).",
+          "Corregidos fallos visuales en la pantalla de carga de viaje rapido y cambios de color en santuarios.",
+          "Portal Web LAN integrado (copia de partidas, mods, trucos, capturas) y apuntado por movimiento con movil (DSU).",
+          "Incluye scripts portatiles, herramientas (hactool, spirv_to_dxil, totk_xlate) e instalador 1-Clic en EN/DE/PT/ES/RU/FR."
+        ]
+      },
       {
         id: "v106625",
         version: "v1.0.66.25-pre",
@@ -632,7 +688,7 @@ window.I18N = {
 
   ru: {
     pageTitle: "TOTK Xbox | Запуск на Xbox Series X",
-    announceText: "Pre-Release v1.0.66.25-pre: стабильные 1080p, плавные шейдеры и быстрый возврат на Xbox Series X.",
+    announceText: "Релиз v1.0.66.36: 12 926 предзагруженных шейдеров, LAN веб-портал, гироскоп и установщик на 6 языках.",
     announceLink: "Смотреть обновления",
     navFeatures: "Возможности",
     navPreview: "Скриншоты",
@@ -646,7 +702,7 @@ window.I18N = {
     heroLine3: "SERIES X",
     heroStrong: "Нативный порт для Xbox Series X Dev Mode.",
     heroDesc: "Запускайте Tears of the Kingdom 1.4.3 на Xbox Series X со своей легальной копией игры. Бесплатный открытый проект без файлов игры и ключей.",
-    heroCtaPrimary: "Скачать Pre-Release",
+    heroCtaPrimary: "Скачать v1.0.66.36",
     heroCtaSecondary: "Код на GitHub",
     heroWinLabel: "XBOX SERIES X / 1080P + 4K UPSCALE / ПЛАВНО",
     heroProofTitle: "Проверено на реальной Xbox Series X",
@@ -687,17 +743,17 @@ window.I18N = {
     copyBtn: "Копировать",
     copiedBtn: "Скопировано",
     steps: [
-      { title: "Скачайте файлы пре-релиза", body: "Скачайте исходники и архив предзагрузки из GitHub Releases в короткую папку без пробелов." },
-      { title: "Выберите легальную копию игры", body: "Используйте свою легальную копию 1.0.0, обновление 1.4.3 и prod.keys на Windows." },
-      { title: "Соберите приложение на ПК", body: "Скрипт извлечёт данные, подготовит шейдеры и создаст ваш личный пакет для Xbox." },
-      { title: "Установите через Xbox Device Portal", body: "По порядку установите totk.cer, Microsoft.VCLibs.x64.14.00.appx и созданный totk.appx." },
-      { title: "Включите Game Mode", body: "В Xbox Dev Home откройте свойства приложения и переключите тип на Game Mode." },
-      { title: "Скопируйте данные на USB 3.0", body: "Поместите папку totk_data в корень NTFS-накопителя и один раз выполните команду ниже." },
-      { title: "Запуск и управление", body: "Запустите приложение. View + Menu открывает настройки, L3 + R3 включает счётчик FPS." }
+      { title: "Скачайте исходники и архив tools", body: "Скачайте код v1.0.66.36 и totk-xbox-v1.0.66.36-tools.zip из GitHub Releases, затем распакуйте оба архива в короткие папки без пробелов." },
+      { title: "Подготовьте легальную копию игры", body: "Используйте свою легальную копию 1.0.0, обновление 1.4.3 и prod.keys на Windows. tools/hactool.exe уже включён для локальной распаковки." },
+      { title: "Соберите личное приложение Xbox", body: "Дважды нажмите 2-Build-Xbox-Package.cmd, чтобы собрать totk.appx со всеми 12 926 сидами шейдеров. Visual Studio и Windows SDK определяются автоматически." },
+      { title: "Установите через 1-Click установщик", body: "Дважды нажмите 1-Start-Xbox-Installer.cmd для запуска GUI на 6 языках и установки totk.cer, VCLibs и totk.appx без удаления сохранений." },
+      { title: "Включите Game Mode", body: "Установщик умеет включать Game Mode сам, либо выберите его вручную в Xbox Dev Home в свойствах приложения (5 120 MiB)." },
+      { title: "Добавьте данные (USB или LocalState)", body: "Скопируйте totk_data в корень NTFS-накопителя USB 3.0 и один раз выполните команду ниже, либо загрузите данные через установщик." },
+      { title: "Запуск, управление и веб-портал", body: "Откройте игру на Xbox. View + Menu для настроек, L3 + R3 для FPS, а встроенный LAN веб-портал на 6 языках работает с сохранениями, модами, читами и гироскопом." }
     ],
     downloadHeading: "Сборка и скачивание",
     downloadLead: "Соберите собственное приложение для Xbox на Windows из легальной копии игры. Файлы игры здесь не хранятся.",
-    btnDownloadBuilder: "Скачать Pre-Release (v1.0.66.25)",
+    btnDownloadBuilder: "Скачать Tools и Seeds (v1.0.66.36)",
     btnComingSoonNote: "Ссылки появятся здесь после публикации.",
     btnBrowseSource: "Код на GitHub",
     reqDump: "Ваша легальная копия 1.0.0, обновление 1.4.3 и prod.keys",
@@ -713,7 +769,7 @@ window.I18N = {
     changelogHeading: "Обновления",
     changelogSub: "Результаты проверок на реальной Xbox Series X Dev Mode.",
     filterAll: "Все",
-    filterPreRelease: "Pre-Release",
+    filterPreRelease: "Релизы",
     filterPerformance: "Скорость",
     filterGraphics: "Графика",
     filterStability: "Стабильность",
@@ -730,6 +786,20 @@ window.I18N = {
     footerDisclaimer: "Независимый бесплатный открытый проект. Не связан с Nintendo или Microsoft. Файлы игры, ключи и готовые приложения не распространяются.",
     backToTop: "Наверх",
     changelog: [
+      {
+        id: "v106636",
+        version: "v1.0.66.36",
+        date: "2027-01-02",
+        category: "Pre-Release",
+        title: "Финальный релиз: 12 926 шейдеров, веб-портал, гироскоп и 1-Click установщик",
+        summary: "Портативные скрипты сборки Windows, готовые утилиты, интерфейс на 6 языках и сиды всех 5 храмов.",
+        details: [
+          "12 926 хеш-записей шейдеров: небо, поверхность, глубины и все 5 храмов (0 критических ошибок за 115 100 кадров).",
+          "Исправлены артефакты экрана загрузки при быстром перемещении и сдвиг цветов в святилищах.",
+          "Встроенный LAN веб-портал (резервные копии сохранений, моды, читы, скриншоты) и прицеливание гироскопом со смартфона (DSU).",
+          "Включены портативные скрипты сборки, утилиты (hactool, spirv_to_dxil, totk_xlate) и 1-Click установщик на EN/DE/PT/ES/RU/FR."
+        ]
+      },
       {
         id: "v106625",
         version: "v1.0.66.25-pre",
@@ -789,7 +859,7 @@ window.I18N = {
 
   fr: {
     pageTitle: "TOTK Xbox | Jouer sur Xbox Series X",
-    announceText: "Pre-Release v1.0.66.25-pre: 1080p stable, shaders fluides et reprise rapide sur Xbox Series X.",
+    announceText: "Version v1.0.66.36: 12 926 shaders precharges, portail web LAN, visee gyroscopique et installateur en 6 langues.",
     announceLink: "Voir les mises a jour",
     navFeatures: "Fonctions",
     navPreview: "Captures",
@@ -803,7 +873,7 @@ window.I18N = {
     heroLine3: "SERIES X",
     heroStrong: "Port natif pour Xbox Series X Dev Mode.",
     heroDesc: "Jouez a Tears of the Kingdom 1.4.3 sur Xbox Series X avec votre propre copie legale du jeu. Projet libre et gratuit sans fichiers de jeu ni cles.",
-    heroCtaPrimary: "Telecharger Pre-Release",
+    heroCtaPrimary: "Telecharger v1.0.66.36",
     heroCtaSecondary: "Code sur GitHub",
     heroWinLabel: "XBOX SERIES X / 1080P + 4K UPSCALE / FLUIDE",
     heroProofTitle: "Teste sur vraie Xbox Series X",
@@ -844,17 +914,17 @@ window.I18N = {
     copyBtn: "Copier",
     copiedBtn: "Copie",
     steps: [
-      { title: "Telecharger la pre-release", body: "Recuperez le code et le pack de prechargement depuis GitHub Releases dans un dossier court sans espaces." },
-      { title: "Choisir votre copie legale", body: "Utilisez votre propre copie legale 1.0.0, mise a jour 1.4.3 et prod.keys sous Windows." },
-      { title: "Creer votre app sur PC", body: "Le script extrait les donnees, prepare les shaders et genere votre app Xbox privee." },
-      { title: "Installer via Xbox Device Portal", body: "Installez totk.cer, Microsoft.VCLibs.x64.14.00.appx et votre totk.appx dans cet ordre." },
-      { title: "Passer en Game Mode", body: "Dans Xbox Dev Home, ouvrez les details de l'app et passez le type sur Game Mode." },
-      { title: "Copier sur cle USB 3.0", body: "Placez le dossier totk_data a la racine d'un disque NTFS et lancez la commande ci-dessous une fois." },
-      { title: "Lancer et controles", body: "Ouvrez l'app. View + Menu affiche les reglages, L3 + R3 affiche les FPS." }
+      { title: "Telecharger le code et le pack tools", body: "Recuperez le code v1.0.66.36 et totk-xbox-v1.0.66.36-tools.zip depuis GitHub Releases, puis extrayez les deux dans des dossiers courts sans espaces." },
+      { title: "Preparer votre copie legale", body: "Utilisez votre copie legale 1.0.0, mise a jour 1.4.3 et prod.keys sous Windows. tools/hactool.exe est inclus pour extraire localement." },
+      { title: "Compiler votre app Xbox privee", body: "Double-cliquez sur 2-Build-Xbox-Package.cmd pour compiler totk.appx avec les 12 926 seeds de shaders. Visual Studio et Windows SDK sont detectes automatiquement." },
+      { title: "Installer avec l'installateur 1-Clic", body: "Double-cliquez sur 1-Start-Xbox-Installer.cmd pour ouvrir l'interface en 6 langues et installer totk.cer, VCLibs et totk.appx sans toucher aux sauvegardes." },
+      { title: "Passer en Game Mode", body: "L'installateur peut activer Game Mode automatiquement, sinon ouvrez Xbox Dev Home et selectionnez Game Mode pour les 5 120 MiB complets." },
+      { title: "Ajouter les donnees (USB ou LocalState)", body: "Copiez totk_data a la racine d'un disque USB 3.0 NTFS et lancez la commande ci-dessous une fois, ou envoyez les donnees via l'installateur." },
+      { title: "Lancement, controles et portail web", body: "Ouvrez l'app sur Xbox. View + Menu ouvre les reglages, L3 + R3 les FPS, et le portail web LAN en 6 langues gere sauvegardes, mods, codes, captures et gyro." }
     ],
     downloadHeading: "Compiler et Telecharger",
     downloadLead: "Creez votre propre app Xbox sous Windows avec votre copie legale. Aucun fichier protege n'est heberge ici.",
-    btnDownloadBuilder: "Telecharger Pre-Release (v1.0.66.25)",
+    btnDownloadBuilder: "Telecharger Tools & Seeds (v1.0.66.36)",
     btnComingSoonNote: "Les liens apparaitront ici apres publication.",
     btnBrowseSource: "Voir le code sur GitHub",
     reqDump: "Votre copie legale 1.0.0, mise a jour 1.4.3 et prod.keys",
@@ -870,7 +940,7 @@ window.I18N = {
     changelogHeading: "Mises a jour",
     changelogSub: "Progres testes sur vraie Xbox Series X Dev Mode.",
     filterAll: "Tout",
-    filterPreRelease: "Pre-Release",
+    filterPreRelease: "Versions",
     filterPerformance: "Performance",
     filterGraphics: "Graphismes",
     filterStability: "Stabilite",
@@ -887,6 +957,20 @@ window.I18N = {
     footerDisclaimer: "Projet independant gratuit et open-source. Non affilie a Nintendo ou Microsoft. Aucun fichier de jeu, cle ou app precompilee n'est distribue.",
     backToTop: "Haut de page",
     changelog: [
+      {
+        id: "v106636",
+        version: "v1.0.66.36",
+        date: "2027-01-02",
+        category: "Pre-Release",
+        title: "Version finale avec 12 926 shaders, portail web, gyro et installateur 1-Clic",
+        summary: "Scripts Windows portables, outils propres inclus, interface en 6 langues et shaders des 5 temples.",
+        details: [
+          "12 926 entrees hash de shaders couvrant ciel, surface, profondeurs et les 5 temples (0 erreur critique sur 115 100 images).",
+          "Correction des defauts d'ecran de chargement en voyage rapide et de la colorimetrie des sanctuaires.",
+          "Portail web LAN integre (sauvegardes, mods, codes, captures) et visee gyroscopique via telephone (DSU).",
+          "Scripts de build portables, outils (hactool, spirv_to_dxil, totk_xlate) et installateur 1-Clic en EN/DE/PT/ES/RU/FR."
+        ]
+      },
       {
         id: "v106625",
         version: "v1.0.66.25-pre",
