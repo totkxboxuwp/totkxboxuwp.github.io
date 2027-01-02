@@ -120,6 +120,7 @@
     applyLink($("link-sponsors"), links.githubSponsors);
     applyLink($("link-patreon"), links.patreon);
     applyLink($("link-youtube"), links.youtube);
+    applyLink($("link-discussions"), links.discussions);
     applyLink($("link-discord-1"), links.discordPrimary);
     applyLink($("link-discord-2"), links.discordSecondary);
 

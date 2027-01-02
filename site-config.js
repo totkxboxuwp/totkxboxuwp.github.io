@@ -15,6 +15,7 @@ window.SITE_CONFIG = {
     coDevProfile: "https://github.com/tainguyenn23",
     github: "https://github.com/karlliyon2/totk-xbox-uwp",
     releases: "https://github.com/Karlliyon2/totk-xbox-uwp/releases/tag/v1.0.66.36",
+    discussions: "https://github.com/Karlliyon2/totk-xbox-uwp/discussions",
     upstream: "https://github.com/valentderah/totk-pc-recomp",
     youtube: "#",
     githubSponsors: "https://github.com/sponsors/karlliyon2",
